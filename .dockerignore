@@ -1,0 +1,16 @@
+.git/
+.idea/
+.vscode/
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.DS_Store
+Dockerfile
+docker-compose.yml
+.github/
+specs/
+README.md
+.specify/
